@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURE 登录</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="phone-shell">
+    <section class="login-screen" aria-label="登录页面">
+      <div class="glow glow-top"></div>
+      <div class="glow glow-left"></div>
+      <div class="glow glow-bottom"></div>
+
+      <header class="brand-pill">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-name">AURE</span>
+      </header>
+
+      <section class="hero-copy">
+        <p class="eyebrow">PREMIUM ACCESS</p>
+        <h1>Sign in<br>to your<br>space</h1>
+        <p class="hero-text">Elegant access for modern brands. Secure, minimal, and crafted for mobile-first experiences.</p>
+      </section>
+
+      <section class="glass-card" aria-label="登录表单">
+        <div class="card-heading">
+          <h2>Welcome back</h2>
+          <p>Sign in to continue your journey.</p>
+        </div>
+
+        <form class="login-form">
+          <label class="field">
+            <span class="field-label">Email</span>
+            <span class="field-box">
+              <span class="field-icon">@</span>
+              <input type="email" value="hello@aurestudio.co" autocomplete="email">
+            </span>
+          </label>
+
+          <label class="field">
+            <span class="field-label">Password</span>
+            <span class="field-box">
+              <span class="field-icon">•</span>
+              <input type="password" value="password123" autocomplete="current-password">
+              <button class="ghost-button" type="button" aria-label="显示或隐藏密码">◦</button>
+            </span>
+          </label>
+
+          <div class="form-row">
+            <label class="remember">
+              <input type="checkbox" checked>
+              <span>Remember me</span>
+            </label>
+            <a href="#" class="text-link">Forgot?</a>
+          </div>
+
+          <button type="submit" class="primary-button">Sign In</button>
+
+          <div class="divider" aria-hidden="true">
+            <span></span>
+            <em>or continue with</em>
+            <span></span>
+          </div>
+
+          <div class="social-row">
+            <button type="button" class="social-button social-button-dark">
+              <span class="social-mark"></span>
+              <span>Apple</span>
+            </button>
+            <button type="button" class="social-button social-button-light">
+              <span class="social-mark"></span>
+              <span>Google</span>
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <div class="home-indicator" aria-hidden="true"></div>
+    </section>
+  </main>
+</body>
+</html>
